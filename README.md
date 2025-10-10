@@ -2,7 +2,7 @@ Nama   : Husna Kamila Syahida<br>
 NIM    : 20230140238<br>
 Kelas  : E<br>
 
-# Dokumentation Basic Kotlin
+# Basic Kotlin Dokumentation 
 
 <div align="center">
   
@@ -17,5 +17,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/47a13ab4-95e7-4577-b875-45b8c5cc36dd" width="600" /> |
 | **5. Set** |
 | <img src="https://github.com/user-attachments/assets/62d1751e-82e8-4d0f-ac28-75eedaa2502d" width="600" /> |
+| **6. Map** |
+| <img src="https://github.com/user-attachments/assets/00e085b8-6843-4ddd-9bbd-3b1de59cdbd8" width="600" /> |
 
 </div>
