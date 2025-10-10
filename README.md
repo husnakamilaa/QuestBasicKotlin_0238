@@ -26,5 +26,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/cc125078-7640-408c-8a77-ff1a0a730ab2" width="600" /> |
 | **9. For** |
 | <img src="https://github.com/user-attachments/assets/c825fc89-5287-4834-be14-430fa9a96bb7" width="600" /> |
+| **10. Function** |
+| <img src="https://github.com/user-attachments/assets/847fcf84-b194-4415-97dd-c8d82bf0a87b" width="600" /> |
 
 </div>
