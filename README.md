@@ -22,5 +22,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/30e14e66-6bf8-417b-af50-9502ce136f15" width="600" /> |
 | **7. If** |
 | <img src="https://github.com/user-attachments/assets/3e204fb0-0cf7-47c4-b310-7059f4c61c21" width="600" /> |
+| **8. When** |
+| <img src="https://github.com/user-attachments/assets/cc125078-7640-408c-8a77-ff1a0a730ab2" width="600" /> |
 
 </div>
