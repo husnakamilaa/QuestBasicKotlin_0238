@@ -36,5 +36,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/89bf5328-a00a-4ad2-aadb-7dad1eda93fa" width="600" /> | 
 | **14. Lambda Expressions** |
 | <img src="https://github.com/user-attachments/assets/19423607-b30f-400a-8205-4e41df58a7a1" width="600" /> | 
+| **15. Class** |
+| <img src="https://github.com/user-attachments/assets/f6e618af-50a6-41be-9b33-f4cc5de11e5f" width="600" /> | 
 
 </div>
