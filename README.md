@@ -44,5 +44,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/81f5a4a4-9ad7-4ada-b75f-5a024281317b" width="600" /> | 
 | **18. Access Properties** |
 | <img src="https://github.com/user-attachments/assets/e7a2ef9a-76a7-4966-ba18-1f088f13010d" width="600" /> | 
+| **19. Member Functions** |
+| <img src="https://github.com/user-attachments/assets/1ee7a6fc-060b-4ea1-a77e-82323355dfcf" width="600" /> | 
 
 </div>
