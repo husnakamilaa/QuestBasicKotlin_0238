@@ -50,5 +50,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/9015dc53-abe3-481b-bfad-cd0aa576dcaf" width="600" /> | 
 | **21. Copy Instances** |
 | <img src="https://github.com/user-attachments/assets/47831ab8-cb69-4f86-8491-47be7cf08048" width="600" /> | 
+| **22. Nullable Types** |
+| <img src="https://github.com/user-attachments/assets/649be3fc-5c8f-4b4b-9591-0cc0207fc890" width="600" /> | 
 
 </div>
