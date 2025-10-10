@@ -52,5 +52,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/47831ab8-cb69-4f86-8491-47be7cf08048" width="600" /> | 
 | **22. Nullable Types** |
 | <img src="https://github.com/user-attachments/assets/649be3fc-5c8f-4b4b-9591-0cc0207fc890" width="600" /> | 
+| **23. Check for Null Values** |
+| <img src="https://github.com/user-attachments/assets/962d3398-80a6-4961-ae96-aaf3583a2a3f" width="600" /> | 
 
 </div>
