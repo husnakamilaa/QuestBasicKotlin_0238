@@ -46,5 +46,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/e7a2ef9a-76a7-4966-ba18-1f088f13010d" width="600" /> | 
 | **19. Member Functions** |
 | <img src="https://github.com/user-attachments/assets/1ee7a6fc-060b-4ea1-a77e-82323355dfcf" width="600" /> | 
+| **20. Compare Instances** |
+| <img src="https://github.com/user-attachments/assets/2fe28b7b-eae4-4946-8a43-63213139e8a1" width="600" /> | 
 
 </div>
