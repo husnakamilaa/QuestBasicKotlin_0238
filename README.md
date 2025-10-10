@@ -56,5 +56,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/962d3398-80a6-4961-ae96-aaf3583a2a3f" width="600" /> | 
 | **24. Use Safe Calls** |
 | <img src="https://github.com/user-attachments/assets/5e12dd1f-2787-40d8-8fb6-f3f885119f1d" width="600" /> | 
+| **25. Use Elvis Operator** |
+| <img src="https://github.com/user-attachments/assets/7bc14e01-e276-4f36-8f07-16c6eb0b4856" width="600" /> | 
 
 </div>
