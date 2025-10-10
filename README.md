@@ -54,5 +54,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/649be3fc-5c8f-4b4b-9591-0cc0207fc890" width="600" /> | 
 | **23. Check for Null Values** |
 | <img src="https://github.com/user-attachments/assets/962d3398-80a6-4961-ae96-aaf3583a2a3f" width="600" /> | 
+| **24. Use Safe Calls** |
+| <img src="https://github.com/user-attachments/assets/5e12dd1f-2787-40d8-8fb6-f3f885119f1d" width="600" /> | 
 
 </div>
