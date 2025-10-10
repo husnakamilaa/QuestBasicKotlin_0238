@@ -28,5 +28,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/c825fc89-5287-4834-be14-430fa9a96bb7" width="600" /> |
 | **10. Function** |
 | <img src="https://github.com/user-attachments/assets/847fcf84-b194-4415-97dd-c8d82bf0a87b" width="600" /> |
+| **11. Named Arguments** |
+| <img src="https://github.com/user-attachments/assets/514f0b47-2831-4d4b-949d-164bb76ff17e" width="600" /> |
 
 </div>
