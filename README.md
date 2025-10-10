@@ -19,5 +19,6 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/62d1751e-82e8-4d0f-ac28-75eedaa2502d" width="600" /> |
 | **6. Map** |
 | <img src="https://github.com/user-attachments/assets/00e085b8-6843-4ddd-9bbd-3b1de59cdbd8" width="600" /> |
+| <img src="https://github.com/user-attachments/assets/30e14e66-6bf8-417b-af50-9502ce136f15" width="600" /> |
 
 </div>
