@@ -6,12 +6,14 @@ Kelas  : E<br>
 
 <div align="center">
   
-| **Function Main** |
+| **1. Function Main** |
 |:----------------------:|
 | <img src="https://github.com/user-attachments/assets/98b788b2-2880-41d9-a3ef-cd67b42d889c" width="600" /> |
-| **Variable** |
+| **2. Variable** |
 | <img src="https://github.com/user-attachments/assets/e4dcbbba-bd16-4a6d-b598-db1db179f67f" width="600" /> |
-| **String Templates** |
+| **3. String Templates** |
 | <img src="https://github.com/user-attachments/assets/05459ad7-fef1-4c6c-8461-191906672272" width="600" /> |
+| **4. List** |
+| <img src="https://github.com/user-attachments/assets/47a13ab4-95e7-4577-b875-45b8c5cc36dd" width="600" /> |
 
 </div>
