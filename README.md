@@ -30,5 +30,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/847fcf84-b194-4415-97dd-c8d82bf0a87b" width="600" /> |
 | **11. Named Arguments** |
 | <img src="https://github.com/user-attachments/assets/514f0b47-2831-4d4b-949d-164bb76ff17e" width="600" /> |
+| **12. Default Value Parameter** |
+| <img src="https://github.com/user-attachments/assets/8daa6e52-d686-4994-8708-189ed119abba" width="600" /> | 
 
 </div>
