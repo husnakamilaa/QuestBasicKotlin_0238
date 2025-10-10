@@ -38,5 +38,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/19423607-b30f-400a-8205-4e41df58a7a1" width="600" /> | 
 | **15. Class** |
 | <img src="https://github.com/user-attachments/assets/f6e618af-50a6-41be-9b33-f4cc5de11e5f" width="600" /> | 
+| **16. Properties** |
+| <img src="https://github.com/user-attachments/assets/c5ea8b02-179b-48f0-b99a-6a62a3deb929" width="600" /> | 
 
 </div>
