@@ -20,5 +20,7 @@ Kelas  : E<br>
 | **6. Map** |
 | <img src="https://github.com/user-attachments/assets/00e085b8-6843-4ddd-9bbd-3b1de59cdbd8" width="600" /> |
 | <img src="https://github.com/user-attachments/assets/30e14e66-6bf8-417b-af50-9502ce136f15" width="600" /> |
+| **7. If** |
+| <img src="https://github.com/user-attachments/assets/3e204fb0-0cf7-47c4-b310-7059f4c61c21" width="600" /> |
 
 </div>
