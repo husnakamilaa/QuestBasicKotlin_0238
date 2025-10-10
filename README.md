@@ -42,5 +42,7 @@ Kelas  : E<br>
 | <img src="https://github.com/user-attachments/assets/c5ea8b02-179b-48f0-b99a-6a62a3deb929" width="600" /> | 
 | **17. Create Instance Class** |
 | <img src="https://github.com/user-attachments/assets/81f5a4a4-9ad7-4ada-b75f-5a024281317b" width="600" /> | 
+| **18. Access Properties** |
+| <img src="https://github.com/user-attachments/assets/e7a2ef9a-76a7-4966-ba18-1f088f13010d" width="600" /> | 
 
 </div>
