@@ -6,9 +6,9 @@ Kelas  : E<br>
 
 <div align="center">
   
-| **Halaman Form Input** |
+| **Function Main** |
 |:----------------------:|
-| <img src="https://github.com/user-attachments/assets/3a958784-f5dd-4f37-b6b4-5bc5ef9fcd5a" width="600" /> |
+| <img src="https://github.com/user-attachments/assets/98b788b2-2880-41d9-a3ef-cd67b42d889c" width="600" /> |
 | **Halaman Daftar** |
 | <img src="https://github.com/user-attachments/assets/e1876c6a-fe17-4a8e-9e66-1953efe0bb71" width="600" /> |
 | **GET /api/records** |
